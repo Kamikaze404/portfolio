@@ -790,12 +790,17 @@ footer a:hover{
     padding: 20px 6%;
   }
 
+  header .brand > span {
+    display: none;
+  }
+
   nav {
-    gap: 17px;
+    gap: 12px;
   }
 
   nav a {
     font-size: 13px;
+    transition: none !important;
   }
 
   .nav-resume {
@@ -832,6 +837,11 @@ footer a:hover{
   .button {
     padding: 13px 22px;
   }
+
+.button--animated {
+    transform: none !important;
+}
+
 
   .ticker {
     font-size: 12px;
